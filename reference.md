@@ -357,6 +357,7 @@ Agent behavioral config. The keys depend on `type`.
 - `settings.agent_speaks_first`, `settings.max_assistant_turns`
 - `system_tools.end_call`: let the agent end the call
 - `data_extraction_fields`: `[{name, type, description, required}]`
+- `knowledge_base.text`: information the agent reads before every reply, added after `system_prompt`. At most 5,000 characters
 
 ```json
 {
@@ -572,6 +573,7 @@ Agent behavioral config. The keys depend on `type`.
 - `settings.agent_speaks_first`, `settings.max_assistant_turns`
 - `system_tools.end_call`: let the agent end the call
 - `data_extraction_fields`: `[{name, type, description, required}]`
+- `knowledge_base.text`: information the agent reads before every reply, added after `system_prompt`. At most 5,000 characters
 
 ```json
 {
