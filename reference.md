@@ -3562,7 +3562,7 @@ Bulk-create annotation items in a task, optionally seeding human annotations
 <dd>
 
 ```python
-from calibrate import Calibrate, AnnotationItemPayload, ItemPayload
+from calibrate import Calibrate
 from calibrate.environment import CalibrateEnvironment
 
 client = Calibrate(
@@ -3572,13 +3572,6 @@ client = Calibrate(
 
 client.annotation_tasks.add_items(
     task_uuid="f47ac10b-58cc-4372-a567-0e02b2c3d479",
-    items=[
-        AnnotationItemPayload(
-            payload=ItemPayload(
-                name="name",
-            ),
-        )
-    ],
 )
 
 ```
@@ -3603,7 +3596,7 @@ client.annotation_tasks.add_items(
 <dl>
 <dd>
 
-**items:** `typing.List[AnnotationItemPayload]` — Items to insert. Insertion order is preserved
+**items:** `typing.Optional[typing.List[AnnotationItemPayload]]` — Items to insert. Insertion order is preserved. Send this or `trace_ids`, not both
     
 </dd>
 </dl>
@@ -3611,7 +3604,15 @@ client.annotation_tasks.add_items(
 <dl>
 <dd>
 
-**annotator_id:** `typing.Optional[str]` — Annotator these initial annotations belong to. Required when any item carries annotations
+**trace_ids:** `typing.Optional[typing.List[str]]` — IDs of the traces to add, one item per trace. An `llm` task takes traces from conversation agents and an `llm-general` task takes traces from basic agents. Send this or `items`, not both
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**annotator_id:** `typing.Optional[str]` — Annotator these initial annotations belong to. Required when any item carries annotations. Not allowed with `trace_ids`
     
 </dd>
 </dl>

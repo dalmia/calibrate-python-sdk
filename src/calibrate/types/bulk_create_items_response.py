@@ -42,6 +42,11 @@ class BulkCreateItemsResponse(UniversalBaseModel):
     ID of the evaluator-run job that holds the scores you provided, present only when you send `evaluator_results` with the items
     """
 
+    skipped_trace_ids: typing.Optional[typing.List[str]] = pydantic.Field(default=None)
+    """
+    IDs of the traces left out because they hold nothing to label, present only when you send `trace_ids`
+    """
+
     if IS_PYDANTIC_V2:
         model_config: typing.ClassVar[pydantic.ConfigDict] = pydantic.ConfigDict(extra="allow", frozen=True)  # type: ignore # Pydantic v2
     else:

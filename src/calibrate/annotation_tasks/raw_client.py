@@ -329,7 +329,8 @@ class RawAnnotationTasksClient:
         self,
         task_uuid: str,
         *,
-        items: typing.Sequence[AnnotationItemPayload],
+        items: typing.Optional[typing.Sequence[AnnotationItemPayload]] = OMIT,
+        trace_ids: typing.Optional[typing.Sequence[str]] = OMIT,
         annotator_id: typing.Optional[str] = OMIT,
         request_options: typing.Optional[RequestOptions] = None,
     ) -> HttpResponse[BulkCreateItemsResponse]:
@@ -341,11 +342,14 @@ class RawAnnotationTasksClient:
         task_uuid : str
             Annotation task to act on
 
-        items : typing.Sequence[AnnotationItemPayload]
-            Items to insert. Insertion order is preserved
+        items : typing.Optional[typing.Sequence[AnnotationItemPayload]]
+            Items to insert. Insertion order is preserved. Send this or `trace_ids`, not both
+
+        trace_ids : typing.Optional[typing.Sequence[str]]
+            IDs of the traces to add, one item per trace. An `llm` task takes traces from conversation agents and an `llm-general` task takes traces from basic agents. Send this or `items`, not both
 
         annotator_id : typing.Optional[str]
-            Annotator these initial annotations belong to. Required when any item carries annotations
+            Annotator these initial annotations belong to. Required when any item carries annotations. Not allowed with `trace_ids`
 
         request_options : typing.Optional[RequestOptions]
             Request-specific configuration.
@@ -360,8 +364,9 @@ class RawAnnotationTasksClient:
             method="POST",
             json={
                 "items": convert_and_respect_annotation_metadata(
-                    object_=items, annotation=typing.Sequence[AnnotationItemPayload], direction="write"
+                    object_=items, annotation=typing.Optional[typing.Sequence[AnnotationItemPayload]], direction="write"
                 ),
+                "trace_ids": trace_ids,
                 "annotator_id": annotator_id,
             },
             headers={
@@ -1209,7 +1214,8 @@ class AsyncRawAnnotationTasksClient:
         self,
         task_uuid: str,
         *,
-        items: typing.Sequence[AnnotationItemPayload],
+        items: typing.Optional[typing.Sequence[AnnotationItemPayload]] = OMIT,
+        trace_ids: typing.Optional[typing.Sequence[str]] = OMIT,
         annotator_id: typing.Optional[str] = OMIT,
         request_options: typing.Optional[RequestOptions] = None,
     ) -> AsyncHttpResponse[BulkCreateItemsResponse]:
@@ -1221,11 +1227,14 @@ class AsyncRawAnnotationTasksClient:
         task_uuid : str
             Annotation task to act on
 
-        items : typing.Sequence[AnnotationItemPayload]
-            Items to insert. Insertion order is preserved
+        items : typing.Optional[typing.Sequence[AnnotationItemPayload]]
+            Items to insert. Insertion order is preserved. Send this or `trace_ids`, not both
+
+        trace_ids : typing.Optional[typing.Sequence[str]]
+            IDs of the traces to add, one item per trace. An `llm` task takes traces from conversation agents and an `llm-general` task takes traces from basic agents. Send this or `items`, not both
 
         annotator_id : typing.Optional[str]
-            Annotator these initial annotations belong to. Required when any item carries annotations
+            Annotator these initial annotations belong to. Required when any item carries annotations. Not allowed with `trace_ids`
 
         request_options : typing.Optional[RequestOptions]
             Request-specific configuration.
@@ -1240,8 +1249,9 @@ class AsyncRawAnnotationTasksClient:
             method="POST",
             json={
                 "items": convert_and_respect_annotation_metadata(
-                    object_=items, annotation=typing.Sequence[AnnotationItemPayload], direction="write"
+                    object_=items, annotation=typing.Optional[typing.Sequence[AnnotationItemPayload]], direction="write"
                 ),
+                "trace_ids": trace_ids,
                 "annotator_id": annotator_id,
             },
             headers={

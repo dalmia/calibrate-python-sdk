@@ -228,7 +228,8 @@ class AnnotationTasksClient:
         self,
         task_uuid: str,
         *,
-        items: typing.Sequence[AnnotationItemPayload],
+        items: typing.Optional[typing.Sequence[AnnotationItemPayload]] = OMIT,
+        trace_ids: typing.Optional[typing.Sequence[str]] = OMIT,
         annotator_id: typing.Optional[str] = OMIT,
         request_options: typing.Optional[RequestOptions] = None,
     ) -> BulkCreateItemsResponse:
@@ -240,11 +241,14 @@ class AnnotationTasksClient:
         task_uuid : str
             Annotation task to act on
 
-        items : typing.Sequence[AnnotationItemPayload]
-            Items to insert. Insertion order is preserved
+        items : typing.Optional[typing.Sequence[AnnotationItemPayload]]
+            Items to insert. Insertion order is preserved. Send this or `trace_ids`, not both
+
+        trace_ids : typing.Optional[typing.Sequence[str]]
+            IDs of the traces to add, one item per trace. An `llm` task takes traces from conversation agents and an `llm-general` task takes traces from basic agents. Send this or `items`, not both
 
         annotator_id : typing.Optional[str]
-            Annotator these initial annotations belong to. Required when any item carries annotations
+            Annotator these initial annotations belong to. Required when any item carries annotations. Not allowed with `trace_ids`
 
         request_options : typing.Optional[RequestOptions]
             Request-specific configuration.
@@ -256,24 +260,17 @@ class AnnotationTasksClient:
 
         Examples
         --------
-        from calibrate import AnnotationItemPayload, Calibrate, ItemPayload
+        from calibrate import Calibrate
 
         client = Calibrate(
             api_key="YOUR_API_KEY",
         )
         client.annotation_tasks.add_items(
             task_uuid="f47ac10b-58cc-4372-a567-0e02b2c3d479",
-            items=[
-                AnnotationItemPayload(
-                    payload=ItemPayload(
-                        name="name",
-                    ),
-                )
-            ],
         )
         """
         _response = self._raw_client.add_items(
-            task_uuid, items=items, annotator_id=annotator_id, request_options=request_options
+            task_uuid, items=items, trace_ids=trace_ids, annotator_id=annotator_id, request_options=request_options
         )
         return _response.data
 
@@ -899,7 +896,8 @@ class AsyncAnnotationTasksClient:
         self,
         task_uuid: str,
         *,
-        items: typing.Sequence[AnnotationItemPayload],
+        items: typing.Optional[typing.Sequence[AnnotationItemPayload]] = OMIT,
+        trace_ids: typing.Optional[typing.Sequence[str]] = OMIT,
         annotator_id: typing.Optional[str] = OMIT,
         request_options: typing.Optional[RequestOptions] = None,
     ) -> BulkCreateItemsResponse:
@@ -911,11 +909,14 @@ class AsyncAnnotationTasksClient:
         task_uuid : str
             Annotation task to act on
 
-        items : typing.Sequence[AnnotationItemPayload]
-            Items to insert. Insertion order is preserved
+        items : typing.Optional[typing.Sequence[AnnotationItemPayload]]
+            Items to insert. Insertion order is preserved. Send this or `trace_ids`, not both
+
+        trace_ids : typing.Optional[typing.Sequence[str]]
+            IDs of the traces to add, one item per trace. An `llm` task takes traces from conversation agents and an `llm-general` task takes traces from basic agents. Send this or `items`, not both
 
         annotator_id : typing.Optional[str]
-            Annotator these initial annotations belong to. Required when any item carries annotations
+            Annotator these initial annotations belong to. Required when any item carries annotations. Not allowed with `trace_ids`
 
         request_options : typing.Optional[RequestOptions]
             Request-specific configuration.
@@ -929,7 +930,7 @@ class AsyncAnnotationTasksClient:
         --------
         import asyncio
 
-        from calibrate import AnnotationItemPayload, AsyncCalibrate, ItemPayload
+        from calibrate import AsyncCalibrate
 
         client = AsyncCalibrate(
             api_key="YOUR_API_KEY",
@@ -939,20 +940,13 @@ class AsyncAnnotationTasksClient:
         async def main() -> None:
             await client.annotation_tasks.add_items(
                 task_uuid="f47ac10b-58cc-4372-a567-0e02b2c3d479",
-                items=[
-                    AnnotationItemPayload(
-                        payload=ItemPayload(
-                            name="name",
-                        ),
-                    )
-                ],
             )
 
 
         asyncio.run(main())
         """
         _response = await self._raw_client.add_items(
-            task_uuid, items=items, annotator_id=annotator_id, request_options=request_options
+            task_uuid, items=items, trace_ids=trace_ids, annotator_id=annotator_id, request_options=request_options
         )
         return _response.data
 
