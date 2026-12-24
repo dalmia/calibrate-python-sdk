@@ -25,7 +25,7 @@ class OutputScaleEntry(UniversalBaseModel):
 
     color: typing.Optional[str] = pydantic.Field(default=None)
     """
-    Color to show for this row. Omit for the default
+    Color to show for this row, one of `red`, `amber`, `green`, `blue`, `purple`, `pink` or `grey`. Omit for the default
     """
 
     if IS_PYDANTIC_V2:
