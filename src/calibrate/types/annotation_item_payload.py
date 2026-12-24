@@ -27,7 +27,7 @@ class AnnotationItemPayload(UniversalBaseModel):
 
     annotations: typing.Optional[typing.Dict[str, typing.Any]] = pydantic.Field(default=None)
     """
-    Human annotations to seed, keyed by evaluator ID. Each evaluator ID must be linked to the task. Put the judgement in `value`, a bool for binary or a number for rating, with optional `reasoning`. Requires `annotator_id`
+    Human annotations to seed, keyed by evaluator ID. Each evaluator ID must be linked to the task. Put the judgement in `value`, a bool for binary or one of the scale's numbers for rating, with optional `reasoning`. Requires `annotator_id`
     """
 
     evaluator_results: typing.Optional[typing.Dict[str, typing.Any]] = pydantic.Field(default=None)

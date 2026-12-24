@@ -3825,7 +3825,7 @@ client.annotation_tasks.create_labelling_jobs(
 <dl>
 <dd>
 
-**comments_enabled:** `typing.Optional[bool]` — When `true`, the labelling form lets the annotator leave a comment on each item
+**comments_enabled:** `typing.Optional[bool]` — When `true`, the labelling form lets the annotator leave a comment on each item. Omit to use the workspace's default
     
 </dd>
 </dl>
@@ -3833,7 +3833,7 @@ client.annotation_tasks.create_labelling_jobs(
 <dl>
 <dd>
 
-**show_rating_scores:** `typing.Optional[bool]` — When `true`, the labelling form shows the score beside the name of each option on rating evaluators. `false` shows the name only
+**show_rating_scores:** `typing.Optional[bool]` — When `true`, the labelling form shows the score beside the name of each option on rating evaluators. `false` shows the name only. Omit to use the workspace's default
     
 </dd>
 </dl>
@@ -3841,7 +3841,7 @@ client.annotation_tasks.create_labelling_jobs(
 <dl>
 <dd>
 
-**reasoning_mode:** `typing.Optional[CreateJobsRequestReasoningMode]` — How the labelling form treats the reasoning box on each judgement. `optional` shows it, `required` shows it and asks the annotator to fill it in, `hidden` leaves it out
+**reasoning_mode:** `typing.Optional[CreateJobsRequestReasoningMode]` — How the labelling form treats the reasoning box on each judgement. `optional` shows it, `required` shows it and asks the annotator to fill it in, `hidden` leaves it out. Omit to use the workspace's default
     
 </dd>
 </dl>

@@ -363,13 +363,13 @@ class AnnotationTasksClient:
             Subset of the task's linked evaluators to show in these jobs. Must be a subset of the current links, an empty list gives a 400. Applies to every annotator's job. Omit (`None`) to snapshot every linked evaluator
 
         comments_enabled : typing.Optional[bool]
-            When `true`, the labelling form lets the annotator leave a comment on each item
+            When `true`, the labelling form lets the annotator leave a comment on each item. Omit to use the workspace's default
 
         show_rating_scores : typing.Optional[bool]
-            When `true`, the labelling form shows the score beside the name of each option on rating evaluators. `false` shows the name only
+            When `true`, the labelling form shows the score beside the name of each option on rating evaluators. `false` shows the name only. Omit to use the workspace's default
 
         reasoning_mode : typing.Optional[CreateJobsRequestReasoningMode]
-            How the labelling form treats the reasoning box on each judgement. `optional` shows it, `required` shows it and asks the annotator to fill it in, `hidden` leaves it out
+            How the labelling form treats the reasoning box on each judgement. `optional` shows it, `required` shows it and asks the annotator to fill it in, `hidden` leaves it out. Omit to use the workspace's default
 
         evaluator_reasoning_modes : typing.Optional[typing.Dict[str, typing.Optional[CreateJobsRequestEvaluatorReasoningModesValue]]]
             Map of evaluator ID to how the labelling form treats the reasoning box for that evaluator, with the same values as `reasoning_mode`. Every ID must be an evaluator on these jobs, otherwise you get a 400. An evaluator left out uses `reasoning_mode`
@@ -1052,13 +1052,13 @@ class AsyncAnnotationTasksClient:
             Subset of the task's linked evaluators to show in these jobs. Must be a subset of the current links, an empty list gives a 400. Applies to every annotator's job. Omit (`None`) to snapshot every linked evaluator
 
         comments_enabled : typing.Optional[bool]
-            When `true`, the labelling form lets the annotator leave a comment on each item
+            When `true`, the labelling form lets the annotator leave a comment on each item. Omit to use the workspace's default
 
         show_rating_scores : typing.Optional[bool]
-            When `true`, the labelling form shows the score beside the name of each option on rating evaluators. `false` shows the name only
+            When `true`, the labelling form shows the score beside the name of each option on rating evaluators. `false` shows the name only. Omit to use the workspace's default
 
         reasoning_mode : typing.Optional[CreateJobsRequestReasoningMode]
-            How the labelling form treats the reasoning box on each judgement. `optional` shows it, `required` shows it and asks the annotator to fill it in, `hidden` leaves it out
+            How the labelling form treats the reasoning box on each judgement. `optional` shows it, `required` shows it and asks the annotator to fill it in, `hidden` leaves it out. Omit to use the workspace's default
 
         evaluator_reasoning_modes : typing.Optional[typing.Dict[str, typing.Optional[CreateJobsRequestEvaluatorReasoningModesValue]]]
             Map of evaluator ID to how the labelling form treats the reasoning box for that evaluator, with the same values as `reasoning_mode`. Every ID must be an evaluator on these jobs, otherwise you get a 400. An evaluator left out uses `reasoning_mode`
