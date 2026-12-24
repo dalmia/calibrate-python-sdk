@@ -332,6 +332,7 @@ class AnnotationTasksClient:
         q: typing.Optional[str] = OMIT,
         evaluator_ids: typing.Optional[typing.Sequence[str]] = OMIT,
         comments_enabled: typing.Optional[bool] = OMIT,
+        show_rating_scores: typing.Optional[bool] = OMIT,
         reasoning_mode: typing.Optional[CreateJobsRequestReasoningMode] = OMIT,
         evaluator_reasoning_modes: typing.Optional[
             typing.Dict[str, typing.Optional[CreateJobsRequestEvaluatorReasoningModesValue]]
@@ -363,6 +364,9 @@ class AnnotationTasksClient:
 
         comments_enabled : typing.Optional[bool]
             When `true`, the labelling form lets the annotator leave a comment on each item
+
+        show_rating_scores : typing.Optional[bool]
+            When `true`, the labelling form shows the score beside the name of each option on rating evaluators. `false` shows the name only
 
         reasoning_mode : typing.Optional[CreateJobsRequestReasoningMode]
             How the labelling form treats the reasoning box on each judgement. `optional` shows it, `required` shows it and asks the annotator to fill it in, `hidden` leaves it out
@@ -398,6 +402,7 @@ class AnnotationTasksClient:
             q=q,
             evaluator_ids=evaluator_ids,
             comments_enabled=comments_enabled,
+            show_rating_scores=show_rating_scores,
             reasoning_mode=reasoning_mode,
             evaluator_reasoning_modes=evaluator_reasoning_modes,
             request_options=request_options,
@@ -1016,6 +1021,7 @@ class AsyncAnnotationTasksClient:
         q: typing.Optional[str] = OMIT,
         evaluator_ids: typing.Optional[typing.Sequence[str]] = OMIT,
         comments_enabled: typing.Optional[bool] = OMIT,
+        show_rating_scores: typing.Optional[bool] = OMIT,
         reasoning_mode: typing.Optional[CreateJobsRequestReasoningMode] = OMIT,
         evaluator_reasoning_modes: typing.Optional[
             typing.Dict[str, typing.Optional[CreateJobsRequestEvaluatorReasoningModesValue]]
@@ -1047,6 +1053,9 @@ class AsyncAnnotationTasksClient:
 
         comments_enabled : typing.Optional[bool]
             When `true`, the labelling form lets the annotator leave a comment on each item
+
+        show_rating_scores : typing.Optional[bool]
+            When `true`, the labelling form shows the score beside the name of each option on rating evaluators. `false` shows the name only
 
         reasoning_mode : typing.Optional[CreateJobsRequestReasoningMode]
             How the labelling form treats the reasoning box on each judgement. `optional` shows it, `required` shows it and asks the annotator to fill it in, `hidden` leaves it out
@@ -1090,6 +1099,7 @@ class AsyncAnnotationTasksClient:
             q=q,
             evaluator_ids=evaluator_ids,
             comments_enabled=comments_enabled,
+            show_rating_scores=show_rating_scores,
             reasoning_mode=reasoning_mode,
             evaluator_reasoning_modes=evaluator_reasoning_modes,
             request_options=request_options,

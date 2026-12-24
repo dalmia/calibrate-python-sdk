@@ -3833,6 +3833,14 @@ client.annotation_tasks.create_labelling_jobs(
 <dl>
 <dd>
 
+**show_rating_scores:** `typing.Optional[bool]` — When `true`, the labelling form shows the score beside the name of each option on rating evaluators. `false` shows the name only
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
 **reasoning_mode:** `typing.Optional[CreateJobsRequestReasoningMode]` — How the labelling form treats the reasoning box on each judgement. `optional` shows it, `required` shows it and asks the annotator to fill it in, `hidden` leaves it out
     
 </dd>
