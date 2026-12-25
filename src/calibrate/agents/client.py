@@ -522,6 +522,7 @@ class AgentsClient:
             - `message_id`: the message ID sent with the trace
             - `feedback.comment`: the comment given by the user along with the feedback for the trace
             - `metadata.<key>`: the metadata entry with that key
+            - `fixed:<value>`: the text after `fixed:`, used unchanged for every trace
 
             Every variable needs a value. Replaces the stored choices, and an empty object clears them
 
@@ -1118,6 +1119,7 @@ class AsyncAgentsClient:
             - `message_id`: the message ID sent with the trace
             - `feedback.comment`: the comment given by the user along with the feedback for the trace
             - `metadata.<key>`: the metadata entry with that key
+            - `fixed:<value>`: the text after `fixed:`, used unchanged for every trace
 
             Every variable needs a value. Replaces the stored choices, and an empty object clears them
 
