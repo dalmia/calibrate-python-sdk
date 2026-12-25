@@ -6,10 +6,10 @@
     "package_name": "calibrate",
     "client_class_name": "Calibrate"
   },
-  "originGitCommit": "8c76c1265c76c0592c2175d06b779f14e57da14f",
+  "originGitCommit": "b7d2257537a481d41a2389700ef6da1eb85db040",
   "originGitCommitIsDirty": false,
   "invokedBy": "ci",
-  "requestedVersion": "0.0.118",
+  "requestedVersion": "0.0.119",
   "ciProvider": "github",
-  "sdkVersion": "0.0.118"
+  "sdkVersion": "0.0.119"
 }
