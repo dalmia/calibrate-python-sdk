@@ -39,6 +39,13 @@ class TaskSummaryResponse(UniversalBaseModel):
     Annotator comments, keyed by item ID
     """
 
+    cannot_rate_items: typing.Optional[typing.Dict[str, typing.Optional[typing.Dict[str, typing.Optional[str]]]]] = (
+        pydantic.Field(default=None)
+    )
+    """
+    Items an annotator marked as ones they cannot rate, keyed by item ID, then annotator ID, with the reason they gave. That annotator's labels on the item are left out of `rows` and of every agreement number
+    """
+
     pagination: PaginationMeta = pydantic.Field()
     """
     Where this page sits in the full item list
