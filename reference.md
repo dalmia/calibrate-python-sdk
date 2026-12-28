@@ -1,6 +1,6 @@
 # Reference
 ## Agents
-<details><summary><code>client.agents.<a href="src/calibrate/agents/client.py">verify_connection</a>(...) -> VerifyConnectionResponse</code></summary>
+<details><summary><code>client.agents.<a href="src/calibrate/agents/client.py#L38-L82">verify_connection</a>(...) -> VerifyConnectionResponse</code></summary>
 <dl>
 <dd>
 
@@ -89,7 +89,7 @@ client.agents.verify_connection(
 </dl>
 </details>
 
-<details><summary><code>client.agents.<a href="src/calibrate/agents/client.py">resolve</a>(...) -> ResolveAgentNamesResponse</code></summary>
+<details><summary><code>client.agents.<a href="src/calibrate/agents/client.py#L84-L115">resolve</a>(...) -> ResolveAgentNamesResponse</code></summary>
 <dl>
 <dd>
 
@@ -165,7 +165,7 @@ client.agents.resolve(
 </dl>
 </details>
 
-<details><summary><code>client.agents.<a href="src/calibrate/agents/client.py">list</a>(...) -> PaginatedResponseAgentSummary</code></summary>
+<details><summary><code>client.agents.<a href="src/calibrate/agents/client.py#L117-L157">list</a>(...) -> PaginatedResponseAgentSummary</code></summary>
 <dl>
 <dd>
 
@@ -252,7 +252,7 @@ client.agents.list()
 </dl>
 </details>
 
-<details><summary><code>client.agents.<a href="src/calibrate/agents/client.py">create</a>(...) -> AgentCreateResponse</code></summary>
+<details><summary><code>client.agents.<a href="src/calibrate/agents/client.py#L159-L271">create</a>(...) -> AgentCreateResponse</code></summary>
 <dl>
 <dd>
 
@@ -419,7 +419,7 @@ For `type=agent`, omitted keys inherit managed defaults. Omit `config` entirely 
 </dl>
 </details>
 
-<details><summary><code>client.agents.<a href="src/calibrate/agents/client.py">get</a>(...) -> AgentResponse</code></summary>
+<details><summary><code>client.agents.<a href="src/calibrate/agents/client.py#L273-L302">get</a>(...) -> AgentResponse</code></summary>
 <dl>
 <dd>
 
@@ -492,7 +492,7 @@ client.agents.get(
 </dl>
 </details>
 
-<details><summary><code>client.agents.<a href="src/calibrate/agents/client.py">update</a>(...) -> AgentResponse</code></summary>
+<details><summary><code>client.agents.<a href="src/calibrate/agents/client.py#L304-L400">update</a>(...) -> AgentResponse</code></summary>
 <dl>
 <dd>
 
@@ -637,7 +637,7 @@ For `type=connection`, changing `agent_url` or `agent_headers` resets the connec
 </dl>
 </details>
 
-<details><summary><code>client.agents.<a href="src/calibrate/agents/client.py">list_evaluators</a>(...) -> PaginatedResponseAgentEvaluatorResponse</code></summary>
+<details><summary><code>client.agents.<a href="src/calibrate/agents/client.py#L402-L450">list_evaluators</a>(...) -> PaginatedResponseAgentEvaluatorResponse</code></summary>
 <dl>
 <dd>
 
@@ -734,7 +734,7 @@ client.agents.list_evaluators(
 </dl>
 </details>
 
-<details><summary><code>client.agents.<a href="src/calibrate/agents/client.py">link_evaluators</a>(...) -> EvaluatorLinkResponse</code></summary>
+<details><summary><code>client.agents.<a href="src/calibrate/agents/client.py#L452-L493">link_evaluators</a>(...) -> EvaluatorLinkResponse</code></summary>
 <dl>
 <dd>
 
@@ -818,7 +818,7 @@ client.agents.link_evaluators(
 </dl>
 </details>
 
-<details><summary><code>client.agents.<a href="src/calibrate/agents/client.py">update_evaluator_trace_variables</a>(...) -> TraceVariablesResponse</code></summary>
+<details><summary><code>client.agents.<a href="src/calibrate/agents/client.py#L495-L553">update_evaluator_trace_variables</a>(...) -> TraceVariablesResponse</code></summary>
 <dl>
 <dd>
 
@@ -926,7 +926,7 @@ Every variable needs a value. Replaces the stored choices, and an empty object c
 </details>
 
 ## Tests
-<details><summary><code>client.tests.<a href="src/calibrate/tests/client.py">bulk_create</a>(...) -> BulkTestUploadResponse</code></summary>
+<details><summary><code>client.tests.<a href="src/calibrate/tests/client.py#L37-L98">bulk_create</a>(...) -> BulkTestUploadResponse</code></summary>
 <dl>
 <dd>
 
@@ -1038,7 +1038,7 @@ Applied to every test in the batch
 </dl>
 </details>
 
-<details><summary><code>client.tests.<a href="src/calibrate/tests/client.py">list</a>(...) -> PaginatedResponseTestListResponse</code></summary>
+<details><summary><code>client.tests.<a href="src/calibrate/tests/client.py#L100-L140">list</a>(...) -> PaginatedResponseTestListResponse</code></summary>
 <dl>
 <dd>
 
@@ -1125,7 +1125,7 @@ client.tests.list()
 </dl>
 </details>
 
-<details><summary><code>client.tests.<a href="src/calibrate/tests/client.py">create</a>(...) -> TestCreateResponse</code></summary>
+<details><summary><code>client.tests.<a href="src/calibrate/tests/client.py#L142-L256">create</a>(...) -> TestCreateResponse</code></summary>
 <dl>
 <dd>
 
@@ -1292,7 +1292,7 @@ Omit to create the test with no config and fill it in later via update
 </dl>
 </details>
 
-<details><summary><code>client.tests.<a href="src/calibrate/tests/client.py">get</a>(...) -> TestResponse</code></summary>
+<details><summary><code>client.tests.<a href="src/calibrate/tests/client.py#L258-L287">get</a>(...) -> TestResponse</code></summary>
 <dl>
 <dd>
 
@@ -1365,7 +1365,7 @@ client.tests.get(
 </dl>
 </details>
 
-<details><summary><code>client.tests.<a href="src/calibrate/tests/client.py">update</a>(...) -> TestResponse</code></summary>
+<details><summary><code>client.tests.<a href="src/calibrate/tests/client.py#L289-L409">update</a>(...) -> TestResponse</code></summary>
 <dl>
 <dd>
 
@@ -1543,7 +1543,7 @@ Replaces the stored config. Omit to leave unchanged
 </details>
 
 ## AgentTests
-<details><summary><code>client.agent_tests.<a href="src/calibrate/agent_tests/client.py">link</a>(...) -> AgentTestsCreateResponse</code></summary>
+<details><summary><code>client.agent_tests.<a href="src/calibrate/agent_tests/client.py#L43-L82">link</a>(...) -> AgentTestsCreateResponse</code></summary>
 <dl>
 <dd>
 
@@ -1627,7 +1627,7 @@ client.agent_tests.link(
 </dl>
 </details>
 
-<details><summary><code>client.agent_tests.<a href="src/calibrate/agent_tests/client.py">list_for_agent</a>(...) -> PaginatedResponseTestListResponse</code></summary>
+<details><summary><code>client.agent_tests.<a href="src/calibrate/agent_tests/client.py#L84-L140">list_for_agent</a>(...) -> PaginatedResponseTestListResponse</code></summary>
 <dl>
 <dd>
 
@@ -1740,7 +1740,7 @@ client.agent_tests.list_for_agent(
 </dl>
 </details>
 
-<details><summary><code>client.agent_tests.<a href="src/calibrate/agent_tests/client.py">list_runs_for_agent</a>(...) -> PaginatedResponseAgentTestRunListItem</code></summary>
+<details><summary><code>client.agent_tests.<a href="src/calibrate/agent_tests/client.py#L142-L211">list_runs_for_agent</a>(...) -> PaginatedResponseAgentTestRunListItem</code></summary>
 <dl>
 <dd>
 
@@ -1865,7 +1865,7 @@ Filter by run type. Omit to return both:
 </dl>
 </details>
 
-<details><summary><code>client.agent_tests.<a href="src/calibrate/agent_tests/client.py">bulk_unlink</a>(...) -> AgentTestsBulkUnlinkResponse</code></summary>
+<details><summary><code>client.agent_tests.<a href="src/calibrate/agent_tests/client.py#L213-L254">bulk_unlink</a>(...) -> AgentTestsBulkUnlinkResponse</code></summary>
 <dl>
 <dd>
 
@@ -1949,7 +1949,7 @@ client.agent_tests.bulk_unlink(
 </dl>
 </details>
 
-<details><summary><code>client.agent_tests.<a href="src/calibrate/agent_tests/client.py">run</a>(...) -> AgentTestRunCreateResponse</code></summary>
+<details><summary><code>client.agent_tests.<a href="src/calibrate/agent_tests/client.py#L256-L294">run</a>(...) -> AgentTestRunCreateResponse</code></summary>
 <dl>
 <dd>
 
@@ -2030,7 +2030,7 @@ client.agent_tests.run(
 </dl>
 </details>
 
-<details><summary><code>client.agent_tests.<a href="src/calibrate/agent_tests/client.py">run_batch</a>(...) -> BatchTestRunResponse</code></summary>
+<details><summary><code>client.agent_tests.<a href="src/calibrate/agent_tests/client.py#L296-L329">run_batch</a>(...) -> BatchTestRunResponse</code></summary>
 <dl>
 <dd>
 
@@ -2103,7 +2103,7 @@ client.agent_tests.run_batch(
 </dl>
 </details>
 
-<details><summary><code>client.agent_tests.<a href="src/calibrate/agent_tests/client.py">get_run</a>(...) -> TestRunStatusResponse</code></summary>
+<details><summary><code>client.agent_tests.<a href="src/calibrate/agent_tests/client.py#L331-L379">get_run</a>(...) -> TestRunStatusResponse</code></summary>
 <dl>
 <dd>
 
@@ -2200,7 +2200,7 @@ client.agent_tests.get_run(
 </dl>
 </details>
 
-<details><summary><code>client.agent_tests.<a href="src/calibrate/agent_tests/client.py">get_run_case</a>(...) -> TestCaseResult</code></summary>
+<details><summary><code>client.agent_tests.<a href="src/calibrate/agent_tests/client.py#L381-L424">get_run_case</a>(...) -> TestCaseResult</code></summary>
 <dl>
 <dd>
 
@@ -2290,7 +2290,7 @@ client.agent_tests.get_run_case(
 </dl>
 </details>
 
-<details><summary><code>client.agent_tests.<a href="src/calibrate/agent_tests/client.py">benchmark</a>(...) -> AgentTestRunCreateResponse</code></summary>
+<details><summary><code>client.agent_tests.<a href="src/calibrate/agent_tests/client.py#L426-L479">benchmark</a>(...) -> AgentTestRunCreateResponse</code></summary>
 <dl>
 <dd>
 
@@ -2391,7 +2391,7 @@ client.agent_tests.benchmark(
 </dl>
 </details>
 
-<details><summary><code>client.agent_tests.<a href="src/calibrate/agent_tests/client.py">get_benchmark</a>(...) -> BenchmarkStatusResponse</code></summary>
+<details><summary><code>client.agent_tests.<a href="src/calibrate/agent_tests/client.py#L481-L529">get_benchmark</a>(...) -> BenchmarkStatusResponse</code></summary>
 <dl>
 <dd>
 
@@ -2489,7 +2489,7 @@ client.agent_tests.get_benchmark(
 </details>
 
 ## Evaluators
-<details><summary><code>client.evaluators.<a href="src/calibrate/evaluators/client.py">list</a>(...) -> PaginatedResponseEvaluatorResponse</code></summary>
+<details><summary><code>client.evaluators.<a href="src/calibrate/evaluators/client.py#L40-L100">list</a>(...) -> PaginatedResponseEvaluatorResponse</code></summary>
 <dl>
 <dd>
 
@@ -2600,7 +2600,7 @@ client.evaluators.list()
 </dl>
 </details>
 
-<details><summary><code>client.evaluators.<a href="src/calibrate/evaluators/client.py">create</a>(...) -> EvaluatorCreateResponse</code></summary>
+<details><summary><code>client.evaluators.<a href="src/calibrate/evaluators/client.py#L102-L181">create</a>(...) -> EvaluatorCreateResponse</code></summary>
 <dl>
 <dd>
 
@@ -2736,7 +2736,7 @@ How the evaluator scores:
 </dl>
 </details>
 
-<details><summary><code>client.evaluators.<a href="src/calibrate/evaluators/client.py">get</a>(...) -> EvaluatorDetailResponseCompact</code></summary>
+<details><summary><code>client.evaluators.<a href="src/calibrate/evaluators/client.py#L183-L221">get</a>(...) -> EvaluatorDetailResponseCompact</code></summary>
 <dl>
 <dd>
 
@@ -2817,7 +2817,7 @@ client.evaluators.get(
 </dl>
 </details>
 
-<details><summary><code>client.evaluators.<a href="src/calibrate/evaluators/client.py">create_version</a>(...) -> VersionCreateResponse</code></summary>
+<details><summary><code>client.evaluators.<a href="src/calibrate/evaluators/client.py#L223-L287">create_version</a>(...) -> VersionCreateResponse</code></summary>
 <dl>
 <dd>
 
@@ -2933,7 +2933,7 @@ client.evaluators.create_version(
 </details>
 
 ## Datasets
-<details><summary><code>client.datasets.<a href="src/calibrate/datasets/client.py">create</a>(...) -> DatasetResponse</code></summary>
+<details><summary><code>client.datasets.<a href="src/calibrate/datasets/client.py#L33-L72">create</a>(...) -> DatasetResponse</code></summary>
 <dl>
 <dd>
 
@@ -3015,7 +3015,7 @@ client.datasets.create(
 </dl>
 </details>
 
-<details><summary><code>client.datasets.<a href="src/calibrate/datasets/client.py">get</a>(...) -> DatasetDetailResponse</code></summary>
+<details><summary><code>client.datasets.<a href="src/calibrate/datasets/client.py#L74-L103">get</a>(...) -> DatasetDetailResponse</code></summary>
 <dl>
 <dd>
 
@@ -3088,7 +3088,7 @@ client.datasets.get(
 </dl>
 </details>
 
-<details><summary><code>client.datasets.<a href="src/calibrate/datasets/client.py">upload_item</a>(...) -> DatasetItemResponse</code></summary>
+<details><summary><code>client.datasets.<a href="src/calibrate/datasets/client.py#L105-L143">upload_item</a>(...) -> DatasetItemResponse</code></summary>
 <dl>
 <dd>
 
@@ -3180,7 +3180,7 @@ client.datasets.upload_item(
 </details>
 
 ## AnnotationTasks
-<details><summary><code>client.annotation_tasks.<a href="src/calibrate/annotation_tasks/client.py">list</a>(...) -> PaginatedResponseAnnotationTaskResponse</code></summary>
+<details><summary><code>client.annotation_tasks.<a href="src/calibrate/annotation_tasks/client.py#L49-L89">list</a>(...) -> PaginatedResponseAnnotationTaskResponse</code></summary>
 <dl>
 <dd>
 
@@ -3267,7 +3267,7 @@ client.annotation_tasks.list()
 </dl>
 </details>
 
-<details><summary><code>client.annotation_tasks.<a href="src/calibrate/annotation_tasks/client.py">create</a>(...) -> AnnotationTaskCreateResponse</code></summary>
+<details><summary><code>client.annotation_tasks.<a href="src/calibrate/annotation_tasks/client.py#L91-L144">create</a>(...) -> AnnotationTaskCreateResponse</code></summary>
 <dl>
 <dd>
 
@@ -3371,7 +3371,7 @@ Task type. Determines the shape of each item's payload.
 </dl>
 </details>
 
-<details><summary><code>client.annotation_tasks.<a href="src/calibrate/annotation_tasks/client.py">get</a>(...) -> AnnotationTaskResponse</code></summary>
+<details><summary><code>client.annotation_tasks.<a href="src/calibrate/annotation_tasks/client.py#L146-L175">get</a>(...) -> AnnotationTaskResponse</code></summary>
 <dl>
 <dd>
 
@@ -3444,7 +3444,7 @@ client.annotation_tasks.get(
 </dl>
 </details>
 
-<details><summary><code>client.annotation_tasks.<a href="src/calibrate/annotation_tasks/client.py">set_evaluators</a>(...) -> EvaluatorSetResponse</code></summary>
+<details><summary><code>client.annotation_tasks.<a href="src/calibrate/annotation_tasks/client.py#L177-L225">set_evaluators</a>(...) -> EvaluatorSetResponse</code></summary>
 <dl>
 <dd>
 
@@ -3536,7 +3536,7 @@ client.annotation_tasks.set_evaluators(
 </dl>
 </details>
 
-<details><summary><code>client.annotation_tasks.<a href="src/calibrate/annotation_tasks/client.py">add_items</a>(...) -> BulkCreateItemsResponse</code></summary>
+<details><summary><code>client.annotation_tasks.<a href="src/calibrate/annotation_tasks/client.py#L227-L275">add_items</a>(...) -> BulkCreateItemsResponse</code></summary>
 <dl>
 <dd>
 
@@ -3633,7 +3633,7 @@ client.annotation_tasks.add_items(
 </dl>
 </details>
 
-<details><summary><code>client.annotation_tasks.<a href="src/calibrate/annotation_tasks/client.py">update_items</a>(...) -> BulkUpdateItemsResponse</code></summary>
+<details><summary><code>client.annotation_tasks.<a href="src/calibrate/annotation_tasks/client.py#L277-L323">update_items</a>(...) -> BulkUpdateItemsResponse</code></summary>
 <dl>
 <dd>
 
@@ -3722,7 +3722,7 @@ client.annotation_tasks.update_items(
 </dl>
 </details>
 
-<details><summary><code>client.annotation_tasks.<a href="src/calibrate/annotation_tasks/client.py">create_labelling_jobs</a>(...) -> CreateJobsResponse</code></summary>
+<details><summary><code>client.annotation_tasks.<a href="src/calibrate/annotation_tasks/client.py#L325-L410">create_labelling_jobs</a>(...) -> CreateJobsResponse</code></summary>
 <dl>
 <dd>
 
@@ -3870,7 +3870,7 @@ client.annotation_tasks.create_labelling_jobs(
 </dl>
 </details>
 
-<details><summary><code>client.annotation_tasks.<a href="src/calibrate/annotation_tasks/client.py">create_evaluator_run</a>(...) -> EvaluatorRunLaunchResponse</code></summary>
+<details><summary><code>client.annotation_tasks.<a href="src/calibrate/annotation_tasks/client.py#L412-L474">create_evaluator_run</a>(...) -> EvaluatorRunLaunchResponse</code></summary>
 <dl>
 <dd>
 
@@ -3980,7 +3980,7 @@ client.annotation_tasks.create_evaluator_run(
 </dl>
 </details>
 
-<details><summary><code>client.annotation_tasks.<a href="src/calibrate/annotation_tasks/client.py">get_evaluator_run</a>(...) -> EvaluatorRunResponse</code></summary>
+<details><summary><code>client.annotation_tasks.<a href="src/calibrate/annotation_tasks/client.py#L476-L511">get_evaluator_run</a>(...) -> EvaluatorRunResponse</code></summary>
 <dl>
 <dd>
 
@@ -4062,7 +4062,7 @@ client.annotation_tasks.get_evaluator_run(
 </dl>
 </details>
 
-<details><summary><code>client.annotation_tasks.<a href="src/calibrate/annotation_tasks/client.py">get_agreement</a>(...) -> TaskAgreementResponse</code></summary>
+<details><summary><code>client.annotation_tasks.<a href="src/calibrate/annotation_tasks/client.py#L513-L566">get_agreement</a>(...) -> TaskAgreementResponse</code></summary>
 <dl>
 <dd>
 
@@ -4166,7 +4166,7 @@ Omit to use `row_added`
 </dl>
 </details>
 
-<details><summary><code>client.annotation_tasks.<a href="src/calibrate/annotation_tasks/client.py">get_summary</a>(...) -> TaskSummaryResponse</code></summary>
+<details><summary><code>client.annotation_tasks.<a href="src/calibrate/annotation_tasks/client.py#L568-L670">get_summary</a>(...) -> TaskSummaryResponse</code></summary>
 <dl>
 <dd>
 
@@ -4322,7 +4322,7 @@ Omit to use `row_added`
 <dl>
 <dd>
 
-**compact:** `typing.Optional[bool]` — Return a compact response that omits heavy detail fields (`rows.payload`, `rows.evaluator_reasoning`, `rows.annotations.reasoning`, `evaluators.versions.system_prompt`, `evaluators.versions.output_config`, `evaluators.versions.variables`, `item_comments`), keeping only the lightweight decision fields. Omit for full detail
+**compact:** `typing.Optional[bool]` — Return a compact response that omits heavy detail fields (`rows.payload`, `rows.evaluator_reasoning`, `rows.annotations.reasoning`, `evaluators.versions.system_prompt`, `evaluators.versions.output_config`, `evaluators.versions.variables`, `item_comments`, `cannot_rate_items`), keeping only the lightweight decision fields. Omit for full detail
     
 </dd>
 </dl>
@@ -4343,7 +4343,7 @@ Omit to use `row_added`
 </details>
 
 ## Annotators
-<details><summary><code>client.annotators.<a href="src/calibrate/annotators/client.py">list</a>() -> typing.List[AnnotatorResponse]</code></summary>
+<details><summary><code>client.annotators.<a href="src/calibrate/annotators/client.py#L30-L54">list</a>() -> typing.List[AnnotatorResponse]</code></summary>
 <dl>
 <dd>
 
@@ -4406,7 +4406,7 @@ client.annotators.list()
 </dl>
 </details>
 
-<details><summary><code>client.annotators.<a href="src/calibrate/annotators/client.py">create</a>(...) -> AnnotatorCreateResponse</code></summary>
+<details><summary><code>client.annotators.<a href="src/calibrate/annotators/client.py#L56-L85">create</a>(...) -> AnnotatorCreateResponse</code></summary>
 <dl>
 <dd>
 
@@ -4479,7 +4479,7 @@ client.annotators.create(
 </dl>
 </details>
 
-<details><summary><code>client.annotators.<a href="src/calibrate/annotators/client.py">update</a>(...) -> AnnotatorResponse</code></summary>
+<details><summary><code>client.annotators.<a href="src/calibrate/annotators/client.py#L87-L125">update</a>(...) -> AnnotatorResponse</code></summary>
 <dl>
 <dd>
 
@@ -4561,7 +4561,7 @@ client.annotators.update(
 </details>
 
 ## Organizations
-<details><summary><code>client.organizations.<a href="src/calibrate/organizations/client.py">current</a>() -> CurrentWorkspaceResponse</code></summary>
+<details><summary><code>client.organizations.<a href="src/calibrate/organizations/client.py#L26-L50">current</a>() -> CurrentWorkspaceResponse</code></summary>
 <dl>
 <dd>
 
@@ -4625,7 +4625,7 @@ client.organizations.current()
 </details>
 
 ## Traces
-<details><summary><code>client.traces.<a href="src/calibrate/traces/client.py">list</a>(...) -> TraceListResponse</code></summary>
+<details><summary><code>client.traces.<a href="src/calibrate/traces/client.py#L40-L157">list</a>(...) -> TraceListResponse</code></summary>
 <dl>
 <dd>
 
@@ -4827,7 +4827,7 @@ Return only traces with this feedback:
 </dl>
 </details>
 
-<details><summary><code>client.traces.<a href="src/calibrate/traces/client.py">create</a>(...) -> TraceIngestResponse</code></summary>
+<details><summary><code>client.traces.<a href="src/calibrate/traces/client.py#L159-L233">create</a>(...) -> TraceIngestResponse</code></summary>
 <dl>
 <dd>
 
@@ -4958,7 +4958,7 @@ client.traces.create(
 </dl>
 </details>
 
-<details><summary><code>client.traces.<a href="src/calibrate/traces/client.py">set_feedback</a>(...) -> TraceFeedbackResponse</code></summary>
+<details><summary><code>client.traces.<a href="src/calibrate/traces/client.py#L235-L279">set_feedback</a>(...) -> TraceFeedbackResponse</code></summary>
 <dl>
 <dd>
 

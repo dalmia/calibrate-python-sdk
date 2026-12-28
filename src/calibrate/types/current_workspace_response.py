@@ -17,6 +17,10 @@ class CurrentWorkspaceResponse(UniversalBaseModel):
             description="Workspace ID. Put this at the front of a Calibrate web address to link straight to something in this workspace, as in `/<uuid>/tests`",
         ),
     ]
+    """
+    Workspace ID. Put this at the front of a Calibrate web address to link straight to something in this workspace, as in `/<uuid>/tests`
+    """
+
     name: str = pydantic.Field()
     """
     Workspace display name

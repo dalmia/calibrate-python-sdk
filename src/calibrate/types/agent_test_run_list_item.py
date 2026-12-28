@@ -17,6 +17,10 @@ class AgentTestRunListItem(UniversalBaseModel):
     uuid_: typing_extensions.Annotated[
         str, FieldMetadata(alias="uuid"), pydantic.Field(alias="uuid", description="Test run job ID")
     ]
+    """
+    Test run job ID
+    """
+
     name: str = pydantic.Field()
     """
     Name of the run. A run nobody has renamed shows its number instead, such as `Run 1` for a test run or `Benchmark 1` for a benchmark

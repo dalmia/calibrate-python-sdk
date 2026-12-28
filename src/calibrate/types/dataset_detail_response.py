@@ -13,6 +13,10 @@ class DatasetDetailResponse(UniversalBaseModel):
     uuid_: typing_extensions.Annotated[
         str, FieldMetadata(alias="uuid"), pydantic.Field(alias="uuid", description="Dataset ID")
     ]
+    """
+    Dataset ID
+    """
+
     name: str = pydantic.Field()
     """
     Dataset name

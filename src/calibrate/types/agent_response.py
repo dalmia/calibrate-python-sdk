@@ -14,6 +14,10 @@ class AgentResponse(UniversalBaseModel):
     uuid_: typing_extensions.Annotated[
         str, FieldMetadata(alias="uuid"), pydantic.Field(alias="uuid", description="ID of the agent")
     ]
+    """
+    ID of the agent
+    """
+
     name: str = pydantic.Field()
     """
     Name of the agent

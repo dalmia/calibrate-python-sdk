@@ -12,6 +12,10 @@ class EvaluatorCreateResponse(UniversalBaseModel):
     uuid_: typing_extensions.Annotated[
         str, FieldMetadata(alias="uuid"), pydantic.Field(alias="uuid", description="ID of the created evaluator")
     ]
+    """
+    ID of the created evaluator
+    """
+
     version_uuid: str = pydantic.Field()
     """
     ID of its initial version

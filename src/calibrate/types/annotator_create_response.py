@@ -12,6 +12,10 @@ class AnnotatorCreateResponse(UniversalBaseModel):
     uuid_: typing_extensions.Annotated[
         str, FieldMetadata(alias="uuid"), pydantic.Field(alias="uuid", description="ID of the newly created annotator")
     ]
+    """
+    ID of the newly created annotator
+    """
+
     message: str = pydantic.Field()
     """
     Success message

@@ -13,6 +13,10 @@ class EvaluatorRunResponse(UniversalBaseModel):
     uuid_: typing_extensions.Annotated[
         str, FieldMetadata(alias="uuid"), pydantic.Field(alias="uuid", description="ID of the evaluator-run job")
     ]
+    """
+    ID of the evaluator-run job
+    """
+
     task_id: typing.Optional[str] = pydantic.Field(default=None)
     """
     ID of the task the job ran on

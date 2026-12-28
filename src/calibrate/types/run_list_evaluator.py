@@ -22,6 +22,10 @@ class RunListEvaluator(UniversalBaseModel):
             description="ID of the evaluator. Absent for the `Tool call` entry, which is not an evaluator in the library",
         ),
     ] = None
+    """
+    ID of the evaluator. Absent for the `Tool call` entry, which is not an evaluator in the library
+    """
+
     name: str = pydantic.Field()
     """
     Name of the evaluator

@@ -14,6 +14,10 @@ class EvaluatorVersionCompact(UniversalBaseModel):
     uuid_: typing_extensions.Annotated[
         str, FieldMetadata(alias="uuid"), pydantic.Field(alias="uuid", description="Version ID")
     ]
+    """
+    Version ID
+    """
+
     version_number: int = pydantic.Field()
     """
     The version's number. The first version is 1, and it goes up by one for each new version of the evaluator

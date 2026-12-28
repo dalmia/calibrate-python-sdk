@@ -12,6 +12,10 @@ class AgentCreateResponse(UniversalBaseModel):
     uuid_: typing_extensions.Annotated[
         str, FieldMetadata(alias="uuid"), pydantic.Field(alias="uuid", description="ID of the newly created agent")
     ]
+    """
+    ID of the newly created agent
+    """
+
     message: str = pydantic.Field()
     """
     Confirmation message

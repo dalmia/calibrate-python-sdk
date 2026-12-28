@@ -13,6 +13,10 @@ class AnnotationTaskResponse(UniversalBaseModel):
     uuid_: typing_extensions.Annotated[
         str, FieldMetadata(alias="uuid"), pydantic.Field(alias="uuid", description="Unique ID for the task")
     ]
+    """
+    Unique ID for the task
+    """
+
     name: str = pydantic.Field()
     """
     Name of the task

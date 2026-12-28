@@ -1,15 +1,15 @@
 {
   "cliVersion": "5.65.0",
   "generatorName": "fernapi/fern-python-sdk",
-  "generatorVersion": "5.15.2",
+  "generatorVersion": "5.45.0",
   "generatorConfig": {
     "package_name": "calibrate",
     "client_class_name": "Calibrate"
   },
-  "originGitCommit": "b7d2257537a481d41a2389700ef6da1eb85db040",
+  "originGitCommit": "f46ab77012d29bd25a109afaa549b75a38ab1b7c",
   "originGitCommitIsDirty": false,
   "invokedBy": "ci",
-  "requestedVersion": "0.0.119",
+  "requestedVersion": "0.0.122",
   "ciProvider": "github",
-  "sdkVersion": "0.0.119"
+  "sdkVersion": "0.0.122"
 }

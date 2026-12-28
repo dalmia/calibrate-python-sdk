@@ -20,6 +20,10 @@ class TraceSummary(UniversalBaseModel):
     uuid_: typing_extensions.Annotated[
         str, FieldMetadata(alias="uuid"), pydantic.Field(alias="uuid", description="Unique ID for the trace")
     ]
+    """
+    Unique ID for the trace
+    """
+
     agent_id: str = pydantic.Field()
     """
     ID of the agent that produced the turn
