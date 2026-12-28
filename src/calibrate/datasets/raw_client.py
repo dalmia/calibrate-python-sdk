@@ -151,21 +151,26 @@ class RawDatasetsClient:
         raise ApiError(status_code=_response.status_code, headers=dict(_response.headers), body=_response_json)
 
     def upload_item(
-        self, dataset_id: str, *, audio: core.File, text: str, request_options: typing.Optional[RequestOptions] = None
+        self,
+        dataset_id: str,
+        *,
+        text: str,
+        audio: typing.Optional[core.File] = OMIT,
+        request_options: typing.Optional[RequestOptions] = None,
     ) -> HttpResponse[DatasetItemResponse]:
         """
-        Upload one audio clip with its transcript and append it to an STT dataset
+        Add one item to a dataset: a WAV file with its transcript for STT, or only the text for TTS
 
         Parameters
         ----------
         dataset_id : str
-            The STT dataset to add the item to
-
-        audio : core.File
-            See core.File for more documentation
+            The dataset to add the item to
 
         text : str
-            Ground-truth transcript of the audio
+            For STT, the ground-truth transcript of the audio. For TTS, the text to synthesize
+
+        audio : typing.Optional[core.File]
+            See core.File for more documentation
 
         request_options : typing.Optional[RequestOptions]
             Request-specific configuration.
@@ -182,7 +187,7 @@ class RawDatasetsClient:
                 "text": text,
             },
             files={
-                "audio": audio,
+                **({"audio": audio} if audio is not None else {}),
             },
             request_options=request_options,
             omit=OMIT,
@@ -347,21 +352,26 @@ class AsyncRawDatasetsClient:
         raise ApiError(status_code=_response.status_code, headers=dict(_response.headers), body=_response_json)
 
     async def upload_item(
-        self, dataset_id: str, *, audio: core.File, text: str, request_options: typing.Optional[RequestOptions] = None
+        self,
+        dataset_id: str,
+        *,
+        text: str,
+        audio: typing.Optional[core.File] = OMIT,
+        request_options: typing.Optional[RequestOptions] = None,
     ) -> AsyncHttpResponse[DatasetItemResponse]:
         """
-        Upload one audio clip with its transcript and append it to an STT dataset
+        Add one item to a dataset: a WAV file with its transcript for STT, or only the text for TTS
 
         Parameters
         ----------
         dataset_id : str
-            The STT dataset to add the item to
-
-        audio : core.File
-            See core.File for more documentation
+            The dataset to add the item to
 
         text : str
-            Ground-truth transcript of the audio
+            For STT, the ground-truth transcript of the audio. For TTS, the text to synthesize
+
+        audio : typing.Optional[core.File]
+            See core.File for more documentation
 
         request_options : typing.Optional[RequestOptions]
             Request-specific configuration.
@@ -378,7 +388,7 @@ class AsyncRawDatasetsClient:
                 "text": text,
             },
             files={
-                "audio": audio,
+                **({"audio": audio} if audio is not None else {}),
             },
             request_options=request_options,
             omit=OMIT,

@@ -3088,7 +3088,7 @@ client.datasets.get(
 </dl>
 </details>
 
-<details><summary><code>client.datasets.<a href="src/calibrate/datasets/client.py#L105-L143">upload_item</a>(...) -> DatasetItemResponse</code></summary>
+<details><summary><code>client.datasets.<a href="src/calibrate/datasets/client.py#L105-L148">upload_item</a>(...) -> DatasetItemResponse</code></summary>
 <dl>
 <dd>
 
@@ -3100,7 +3100,7 @@ client.datasets.get(
 <dl>
 <dd>
 
-Upload one audio clip with its transcript and append it to an STT dataset
+Add one item to a dataset: a WAV file with its transcript for STT, or only the text for TTS
 </dd>
 </dl>
 </dd>
@@ -3143,7 +3143,7 @@ client.datasets.upload_item(
 <dl>
 <dd>
 
-**dataset_id:** `str` — The STT dataset to add the item to
+**dataset_id:** `str` — The dataset to add the item to
     
 </dd>
 </dl>
@@ -3151,7 +3151,7 @@ client.datasets.upload_item(
 <dl>
 <dd>
 
-**audio:** `core.File` — WAV file of the spoken audio, at most 25 MB and 10 minutes long
+**text:** `str` — For STT, the ground-truth transcript of the audio. For TTS, the text to synthesize
     
 </dd>
 </dl>
@@ -3159,7 +3159,7 @@ client.datasets.upload_item(
 <dl>
 <dd>
 
-**text:** `str` — Ground-truth transcript of the audio
+**audio:** `typing.Optional[core.File]` — WAV file of the spoken audio, at most 25 MB and 10 minutes long. **Required for STT datasets. Must be omitted for TTS datasets**
     
 </dd>
 </dl>
