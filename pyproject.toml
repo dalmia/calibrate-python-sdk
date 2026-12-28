@@ -6,7 +6,7 @@ license-files = ["LICENSE"]
 
 [tool.poetry]
 name = "calibrate-sdk"
-version = "0.0.124"
+version = "0.0.125"
 description = "Python SDK for the Calibrate agent evaluation platform API."
 readme = "README.md"
 authors = [
