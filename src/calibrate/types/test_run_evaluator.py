@@ -15,6 +15,10 @@ class TestRunEvaluator(UniversalBaseModel):
         FieldMetadata(alias="uuid"),
         pydantic.Field(alias="uuid", description="ID of the evaluator"),
     ] = None
+    """
+    ID of the evaluator
+    """
+
     name: typing.Optional[str] = pydantic.Field(default=None)
     """
     Name of the evaluator

@@ -14,6 +14,10 @@ class ItemUpdatePayload(UniversalBaseModel):
     uuid_: typing_extensions.Annotated[
         str, FieldMetadata(alias="uuid"), pydantic.Field(alias="uuid", description="ID of the item to update")
     ]
+    """
+    ID of the item to update
+    """
+
     payload: ItemPayload = pydantic.Field()
     """
     The item's new payload. It replaces the stored one. `name` is unique within the task for every type, and `description` is accepted by every type. The other fields depend on the task `type`:

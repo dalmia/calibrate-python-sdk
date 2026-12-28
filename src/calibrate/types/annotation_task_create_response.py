@@ -12,6 +12,10 @@ class AnnotationTaskCreateResponse(UniversalBaseModel):
     uuid_: typing_extensions.Annotated[
         str, FieldMetadata(alias="uuid"), pydantic.Field(alias="uuid", description="ID of the newly created task")
     ]
+    """
+    ID of the newly created task
+    """
+
     message: str = pydantic.Field()
     """
     Confirmation that the task was created

@@ -12,6 +12,10 @@ class DatasetItemResponse(UniversalBaseModel):
     uuid_: typing_extensions.Annotated[
         str, FieldMetadata(alias="uuid"), pydantic.Field(alias="uuid", description="Dataset item ID")
     ]
+    """
+    Dataset item ID
+    """
+
     audio_path: typing.Optional[str] = pydantic.Field(default=None)
     """
     Presigned download URL for the item's audio

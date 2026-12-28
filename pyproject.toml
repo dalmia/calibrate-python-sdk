@@ -1,13 +1,17 @@
 [project]
 name = "calibrate-sdk"
 dynamic = ["version"]
+license = "MIT"
+license-files = ["LICENSE"]
 
 [tool.poetry]
 name = "calibrate-sdk"
-version = "0.0.121"
-description = ""
+version = "0.0.122"
+description = "Python SDK for the Calibrate agent evaluation platform API."
 readme = "README.md"
-authors = []
+authors = [
+    "Aman Dalmia <aman.dalmia@artpark.in>"
+]
 keywords = []
 license = "MIT"
 classifiers = [
@@ -26,8 +30,7 @@ classifiers = [
     "Operating System :: POSIX :: Linux",
     "Operating System :: Microsoft :: Windows",
     "Topic :: Software Development :: Libraries :: Python Modules",
-    "Typing :: Typed",
-    "License :: OSI Approved :: MIT License"
+    "Typing :: Typed"
 ]
 packages = [
     { include = "calibrate", from = "src"}
@@ -38,9 +41,9 @@ Repository = 'https://github.com/dalmia/calibrate-python-sdk'
 
 [tool.poetry.dependencies]
 python = "^3.10"
-aiohttp = { version = ">=3.14.1,<4", optional = true, python = ">=3.10"}
+aiohttp = { version = ">=3.14.1,<4", optional = true}
 httpx = ">=0.21.2"
-httpx-aiohttp = { version = "0.1.8", optional = true, python = ">=3.10"}
+httpx-aiohttp = { version = "^0.1.8", optional = true}
 pydantic = ">= 1.9.2"
 pydantic-core = ">=2.18.2,<3.0.0"
 typing_extensions = ">= 4.0.0"

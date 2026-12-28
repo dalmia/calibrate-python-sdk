@@ -13,6 +13,10 @@ class LabellingJobCreated(UniversalBaseModel):
     uuid_: typing_extensions.Annotated[
         str, FieldMetadata(alias="uuid"), pydantic.Field(alias="uuid", description="ID of the labelling job")
     ]
+    """
+    ID of the labelling job
+    """
+
     public_token: str = pydantic.Field()
     """
     Token that opens the annotator's labelling page without signing in

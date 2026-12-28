@@ -12,6 +12,10 @@ class TraceIngestResponse(UniversalBaseModel):
     uuid_: typing_extensions.Annotated[
         str, FieldMetadata(alias="uuid"), pydantic.Field(alias="uuid", description="Unique ID for the trace")
     ]
+    """
+    Unique ID for the trace
+    """
+
     message_id: typing.Optional[str] = pydantic.Field(default=None)
     """
     The message ID you sent, if any

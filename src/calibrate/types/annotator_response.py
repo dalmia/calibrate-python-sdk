@@ -13,6 +13,10 @@ class AnnotatorResponse(UniversalBaseModel):
     uuid_: typing_extensions.Annotated[
         str, FieldMetadata(alias="uuid"), pydantic.Field(alias="uuid", description="Annotator ID")
     ]
+    """
+    Annotator ID
+    """
+
     name: str = pydantic.Field()
     """
     Annotator name

@@ -13,6 +13,10 @@ class TestResponse(UniversalBaseModel):
     uuid_: typing_extensions.Annotated[
         str, FieldMetadata(alias="uuid"), pydantic.Field(alias="uuid", description="Unique ID for the test")
     ]
+    """
+    Unique ID for the test
+    """
+
     name: str = pydantic.Field()
     """
     Name of the test

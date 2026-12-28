@@ -16,6 +16,10 @@ class AgentEvaluatorResponse(UniversalBaseModel):
     uuid_: typing_extensions.Annotated[
         str, FieldMetadata(alias="uuid"), pydantic.Field(alias="uuid", description="Evaluator ID")
     ]
+    """
+    Evaluator ID
+    """
+
     name: str = pydantic.Field()
     """
     Evaluator name
