@@ -1,1 +1,3 @@
 # Specify files that shouldn't be modified by Fern
+src/calibrate/item_files.py
+tests/test_item_files.py
