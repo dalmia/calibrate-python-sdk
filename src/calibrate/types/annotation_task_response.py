@@ -7,6 +7,7 @@ import typing_extensions
 from ..core.pydantic_utilities import IS_PYDANTIC_V2, UniversalBaseModel
 from ..core.serialization import FieldMetadata
 from .annotation_task_response_type import AnnotationTaskResponseType
+from .annotation_task_settings import AnnotationTaskSettings
 
 
 class AnnotationTaskResponse(UniversalBaseModel):
@@ -34,6 +35,11 @@ class AnnotationTaskResponse(UniversalBaseModel):
     description: typing.Optional[str] = pydantic.Field(default=None)
     """
     The task's description
+    """
+
+    settings: AnnotationTaskSettings = pydantic.Field()
+    """
+    How this task's labelling job pages differ from the workspace's
     """
 
     created_at: str = pydantic.Field()

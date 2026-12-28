@@ -27,6 +27,7 @@ if typing.TYPE_CHECKING:
     from .annotation_task_create_response import AnnotationTaskCreateResponse
     from .annotation_task_response import AnnotationTaskResponse
     from .annotation_task_response_type import AnnotationTaskResponseType
+    from .annotation_task_settings import AnnotationTaskSettings
     from .annotator_create_response import AnnotatorCreateResponse
     from .annotator_response import AnnotatorResponse
     from .answer_summary import AnswerSummary
@@ -173,6 +174,7 @@ _dynamic_imports: typing.Dict[str, str] = {
     "AnnotationTaskCreateResponse": ".annotation_task_create_response",
     "AnnotationTaskResponse": ".annotation_task_response",
     "AnnotationTaskResponseType": ".annotation_task_response_type",
+    "AnnotationTaskSettings": ".annotation_task_settings",
     "AnnotatorCreateResponse": ".annotator_create_response",
     "AnnotatorResponse": ".annotator_response",
     "AnswerSummary": ".answer_summary",
@@ -343,6 +345,7 @@ __all__ = [
     "AnnotationTaskCreateResponse",
     "AnnotationTaskResponse",
     "AnnotationTaskResponseType",
+    "AnnotationTaskSettings",
     "AnnotatorCreateResponse",
     "AnnotatorResponse",
     "AnswerSummary",
