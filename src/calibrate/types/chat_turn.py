@@ -4,6 +4,7 @@ import typing
 
 import pydantic
 from ..core.pydantic_utilities import IS_PYDANTIC_V2, UniversalBaseModel
+from .item_file import ItemFile
 
 
 class ChatTurn(UniversalBaseModel):
@@ -29,6 +30,11 @@ class ChatTurn(UniversalBaseModel):
     versions: typing.Optional[typing.Dict[str, typing.Optional[str]]] = pydantic.Field(default=None)
     """
     Other forms of the same text, such as a translation or a human rewrite, keyed by the name annotators see for each. Shown to annotators only. Requires text in `content`
+    """
+
+    file: typing.Optional[ItemFile] = pydantic.Field(default=None)
+    """
+    File shown to annotators inside this message. For a voice note, put its transcript in `content`. Evaluators cannot run on an item with an image, a video, or a voice note without a transcript
     """
 
     if IS_PYDANTIC_V2:

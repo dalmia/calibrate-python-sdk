@@ -74,6 +74,8 @@ if typing.TYPE_CHECKING:
     from .inter_annotator_agreement import InterAnnotatorAgreement
     from .inter_annotator_agreement_kappa_blank_reason import InterAnnotatorAgreementKappaBlankReason
     from .inter_annotator_agreement_kappa_type import InterAnnotatorAgreementKappaType
+    from .item_file import ItemFile
+    from .item_file_type import ItemFileType
     from .item_metadata_entry import ItemMetadataEntry
     from .item_payload import ItemPayload
     from .item_payload_agent_response import ItemPayloadAgentResponse
@@ -218,6 +220,8 @@ _dynamic_imports: typing.Dict[str, str] = {
     "InterAnnotatorAgreement": ".inter_annotator_agreement",
     "InterAnnotatorAgreementKappaBlankReason": ".inter_annotator_agreement_kappa_blank_reason",
     "InterAnnotatorAgreementKappaType": ".inter_annotator_agreement_kappa_type",
+    "ItemFile": ".item_file",
+    "ItemFileType": ".item_file_type",
     "ItemMetadataEntry": ".item_metadata_entry",
     "ItemPayload": ".item_payload",
     "ItemPayloadAgentResponse": ".item_payload_agent_response",
@@ -386,6 +390,8 @@ __all__ = [
     "InterAnnotatorAgreement",
     "InterAnnotatorAgreementKappaBlankReason",
     "InterAnnotatorAgreementKappaType",
+    "ItemFile",
+    "ItemFileType",
     "ItemMetadataEntry",
     "ItemPayload",
     "ItemPayloadAgentResponse",
